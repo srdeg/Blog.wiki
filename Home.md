@@ -1,4 +1,6 @@
-Nomophobia: Disease or Addiction?
+**Nomophobia: Disease or Addiction?**
+
+![](https://www.iberdrola.com/documents/20125/1507777/Nomofobia_746x419.jpg/593a02db-be64-f747-2702-8fa683fab827?t=1641285963834)
 
 
 
@@ -19,7 +21,7 @@ And this app offers other features also, which help users to use their smartphon
 If with that we are able to divert today's youth mind from constantly focusing on smartphones, then we surely see some best minds changing the world with their ideas.
 
 
-Reference
+**Reference**
 1. Bivin JB, Mathew P, Thulasi PC, Philip J. Nomophobia-do we really need to worry about? Rev Prog. 2013;1:1–5. [Google Scholar]
 2. Bianchi A, Phillips JG. Psychological predictors of problem mobile phone use. Cyber Psychol Behav. 2005;8:39–51. [PubMed] [Google Scholar]
 3. Mick DG, Fournier S. Paradoxes of technology: Consumer cognizance, emotions, and coping strategies. J Consumer Res. 1998:123–43. [Google Scholar]
